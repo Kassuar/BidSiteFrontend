@@ -16,7 +16,7 @@ function App() {
         <>
             {token && <Navbar />}
 
-            <Routes>
+            <Routes> 
 
                 <Route
                     path="/"
